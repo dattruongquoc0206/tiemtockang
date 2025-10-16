@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Tiem Toc Kang - Men's Barbershop</title>
+    <meta name="description" content="Tiem Toc Kang - Premium men's barbershop. Book your next haircut online easily.">
+    <meta name="keywords" content="barber, barbershop, men's haircut, tiem toc kang, booking">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Tiem Toc Kang</h1>
+        <p>Your Neighborhood Barbershop</p>
+        <div id="auth-container">
+            </div>
+        <div id="user-info" class="hidden">
+            <p>Welcome, <span id="user-name"></span>!</p>
+            <button id="sign-out-button">Sign Out</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="customer-view" class="hidden">
+            <h2>Book Your Slot</h2>
+            <p>Please select an available time slot below.</p>
+            <div id="schedule-container">
+                <div class="loader"></div>
+            </div>
+        </section>
+
+        <section id="owner-view" class="hidden">
+            <h2>Booking Calendar</h2>
+            <iframe id="owner-calendar"
+                src="https://calendar.google.com/calendar/embed?src=YOUR_OWNER_EMAIL%40gmail.com&ctz=Asia%2FHo_Chi_Minh" 
+                style="border: 0" width="800" height="600" frameborder="0" scrolling="no">
+            </iframe>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tiem Toc Kang. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="script.js"></script>
+</body>
+</html>
